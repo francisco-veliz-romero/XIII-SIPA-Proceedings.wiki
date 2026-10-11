@@ -20,9 +20,25 @@ In construction
   + **Part and Chapter titles in single pages**
   + **Page inner titles**
   + **Bookmarks for Browser and Viewer TOCs**
-- [**Introduction and pre-TOC content**]()
+- [**Introduction and pre-TOC content**](https://github.com/francisco-veliz-romero/XIII-SIPA-Proceedings/wiki/Introduction-and-pre%E2%80%90TOC-content)
   + **Include pre-content pdfs**
   + **Organizing committee**
-- [** **]()
-- [** **]()
-- [** **]()
+  + **keynote lectures' and Discussion semblance boxes**
+  + **Document's keynote lecture boxes**
+  + **Discussion's forum semblance boxes**
+- [**Proceeding's inner documents (keynotes, abstracts, etc.)**](https://github.com/francisco-veliz-romero/XIII-SIPA-Proceedings/wiki/Proceeding's-inner-documents-(keynotes,-abstracts,-etc.))
+  + **Steps prior to writing a document**
+     - **TexWorks helper**
+     - **Bibliography**
+  + **Document's writing**
+     - **Document's main information (header)**
+     - **Document's abstract and keywords**
+     - **Tables**
+     - **Figures**
+  + **Add images to the document**
+- [**How to bypass the proceedings' TOC and bookmark's rules**]()
+  + **Add a different TOC, document and bookmark content for the same entry**
+  + **Add a section title that behaves as a chapter one**
+  + **Add only an author's name in TOC**
+  + **Add a numbered section title without author**
+  + **Add the author's name as a bookmark instead of it's work title**
