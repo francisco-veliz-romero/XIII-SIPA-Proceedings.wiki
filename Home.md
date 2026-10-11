@@ -13,7 +13,8 @@ However, if someone is more interested to understand the **.cls** and **.sty** d
 
 ## Table of Contents
 
-In construction
+It seems that the wiki re-ordered the pages inside of it. Thereby, i created this small TOC for the viewers to allow them understand the template
+
 - [**Document's general configurations**](https://github.com/francisco-veliz-romero/XIII-SIPA-Proceedings/wiki/Document%E2%80%99s-general-configurations)
   + **Proceedings’ main configurations**
   + **Customization of header’s subtitles**
@@ -36,7 +37,7 @@ In construction
      - **Tables**
      - **Figures**
   + **Add images to the document**
-- [**How to bypass the proceedings' TOC and bookmark's rules**]()
+- [**How to bypass the proceedings' TOC and bookmark's rules**](https://github.com/francisco-veliz-romero/XIII-SIPA-Proceedings/wiki/How-to-bypass-the-proceedings'-TOC-and-bookmark's-rules)
   + **Add a different TOC, document and bookmark content for the same entry**
   + **Add a section title that behaves as a chapter one**
   + **Add only an author's name in TOC**
