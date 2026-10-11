@@ -240,7 +240,7 @@ However, in the case of figures, it seems that Babel package disables or prevent
 \end{englishfigure}
 ```
 
-## Add images to the text
+## Add images to the document
 
 This LaTeX template has four specific commands to include images within the text, which can be used to show the viewers specific moments that occurred during the event or congress to which the proceedings belong.
 
