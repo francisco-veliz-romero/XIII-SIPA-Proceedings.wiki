@@ -14,3 +14,15 @@ However, if someone is more interested to understand the **.cls** and **.sty** d
 ## Table of Contents
 
 In construction
+- [**Document's general configurations**](https://github.com/francisco-veliz-romero/XIII-SIPA-Proceedings/wiki/Document%E2%80%99s-general-configurations)
+  + **Proceedings’ main configurations**
+  + **Customization of header’s subtitles**
+  + **Part and Chapter titles in single pages**
+  + **Page inner titles**
+  + **Bookmarks for Browser and Viewer TOCs**
+- [**Introduction and pre-TOC content**]()
+  + **Include pre-content pdfs**
+  + **Organizing committee**
+- [** **]()
+- [** **]()
+- [** **]()
