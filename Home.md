@@ -25,8 +25,8 @@ It seems that the wiki re-ordered the pages inside of it. Thereby, i created thi
   + **Include pre-content pdfs**
   + **Organizing committee**
   + **keynote lectures' and Discussion semblance boxes**
-  + **Document's keynote lecture boxes**
-  + **Discussion's forum semblance boxes**
+     - **Document's keynote lecture boxes**
+     - **Discussion's forum semblance boxes**
 - [**Proceeding's inner documents (keynotes, abstracts, etc.)**](https://github.com/francisco-veliz-romero/XIII-SIPA-Proceedings/wiki/Proceeding's-inner-documents-(keynotes,-abstracts,-etc.))
   + **Steps prior to writing a document**
      - **TexWorks helper**
